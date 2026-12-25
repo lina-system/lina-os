@@ -19,4 +19,4 @@ Versions follow `0.0.1-alpha.YYYYMMDD.N`.
 
 ## License
 
-LINA OS is licensed under AGPL-3.0 ([LICENSE](LICENSE)).
+LINA OS is licensed under the Sustainable Use License 1.0 ([LICENSE](LICENSE)). Omarchy, LINA and the other components it installs keep their own licenses.
