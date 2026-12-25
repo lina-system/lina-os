@@ -1,0 +1,4 @@
+# Same as lina: no automatic review. Comment `@coderabbitai review` on a pull request to ask for one.
+reviews:
+  auto_review:
+    enabled: false
