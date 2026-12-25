@@ -1,11 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lina-symbol-dark.svg">
-    <img src="docs/assets/lina-symbol.svg" alt="LINA butterfly symbol" width="120">
-  </picture>
-</p>
-
-<h1 align="center">LINA OS</h1>
+<p align="center"><img src="docs/assets/lina-os-og.jpg" alt="Lina OS: Lina smiling at a table with a cup of coffee" width="100%"></p>
 
 <p align="center">
   <b>A Linux computer with LINA built in.</b><br>
