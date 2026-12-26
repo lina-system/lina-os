@@ -1,22 +1,53 @@
-# LINA OS
+<p align="center"><img src="docs/assets/lina-os-og.jpg" alt="Lina OS: Lina smiling at a table with a cup of coffee" width="100%"></p>
 
-A Linux distribution built around [LINA](https://github.com/lina-system/lina), on top of [Omarchy](https://omarchy.org), with Hangul input set up from the start.
+<p align="center">
+  <b>A Linux computer with LINA built in.</b><br>
+  Your world. One connected mind.
+</p>
 
-## Scope
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Sustainable%20Use-456FFF.svg" alt="License: Sustainable Use 1.0"></a>
+  <a href="https://github.com/lina-system/lina-os/issues/1"><img src="https://img.shields.io/badge/status-exploration-orange.svg" alt="Status: Exploration"></a>
+</p>
 
-- LINA OS ships no component code of its own. `manifest/lina-os.toml` pins released artifacts: the LINA core (Python, a fork of Hermes Agent), the [LINA app](https://github.com/lina-system/lina-app) for the web, OCX for models, omo for work, and the Postgres + pgvector image that LINA installs and manages in Docker. LINA OS adds only the OS layer around them.
-- Three profiles in `profiles/`:
-  - `main`: LINA and the app on one machine.
-  - `headless`: LINA without a desktop.
-  - `device`: a connected device that works for a main LINA.
-- Install on a device or in a VM.
-- Update, snapshot and recovery. An OS snapshot is not a LINA restore.
-- Desktop integration: theme, bar, launcher, notifications and shortcuts.
+<p align="center">
+  <a href="https://github.com/lina-system/lina">LINA</a> ·
+  <a href="docs/definition.md">Definition</a> ·
+  <a href="https://github.com/lina-system/lina-os/issues/1">Roadmap</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-LINA OS is an exploration. Nothing here is needed to use LINA, and nothing is built before LINA and the web app run on Omarchy. The definition is in [docs/definition.md](docs/definition.md); the roadmap is [#1](https://github.com/lina-system/lina-os/issues/1).
+LINA OS is a Linux distribution with [LINA](https://github.com/lina-system/lina) installed. You start at a desktop and use windows and a web browser as on any computer, with your agents close at hand.
 
-Versions follow `0.0.1-alpha.YYYYMMDD.N`.
+> [!NOTE]
+> **There is nothing to install yet.** LINA comes first, and LINA OS has no release date. To use LINA today, start with the [LINA install guide](https://github.com/lina-system/lina/blob/main/docs/operations/install.md); you do not need LINA OS for it.
 
-## License
+## What it is meant to be
 
-LINA OS is licensed under the Sustainable Use License 1.0 ([LICENSE](LICENSE)). Omarchy, LINA and the other components it installs keep their own licenses.
+- **A normal computer first.** Your windows, apps and browser work the way you expect.
+- **Familiar from the web app.** Moving between LINA in the browser and LINA OS should not feel like learning a new product.
+- **Agents that can use the computer with you.** They open apps, organize files and change settings.
+- **Hangul from the first login.** Korean input is set up from the start.
+
+## Two ways to use it
+
+| Mode | Where LINA runs | Who it is for |
+| --- | --- | --- |
+| **Client** | On a separate server that this computer connects to | Most people. This mode comes first. |
+| **All-in-one** | On this computer, which is both the LINA server and your main OS | People who want everything on one machine |
+
+## What lives here
+
+This repository holds the OS layer only. LINA itself, including its web app, is developed in [lina-system/lina](https://github.com/lina-system/lina).
+
+| Path | What lives here |
+| --- | --- |
+| [`docs/definition.md`](docs/definition.md) | Early technical definition, on top of [Omarchy](https://omarchy.org). It predates the two modes above and will be revised before work starts. |
+| [`manifest/lina-os.toml`](manifest/lina-os.toml) | Format for pinning released components. Nothing is pinned yet. |
+| [`profiles/`](profiles/) | Placeholders for the install profiles in the early definition |
+
+## License and contributions
+
+LINA OS is licensed under the Sustainable Use License 1.0 ([LICENSE](LICENSE)). You may use and modify it for your own internal business, non-commercial or personal use; you may not sell it or offer it as a service to others. Omarchy, LINA and the other components keep their own licenses.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report a problem or an idea in this repository's [Issues](https://github.com/lina-system/lina-os/issues).
